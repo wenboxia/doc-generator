@@ -1,0 +1,21 @@
+{
+  "name": "doc-generator",
+  "version": "1.0.0",
+  "description": "Generate PRD, tech spec, CLAUDE.md, and dev guide from a product idea. Claude Code skill.",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "agent-skills",
+    "liangyi",
+    "prd",
+    "tech-spec",
+    "documentation",
+    "product-development"
+  ],
+  "author": "WENBO XIA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wenboxia/doc-generator"
+  }
+}
